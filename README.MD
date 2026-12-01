@@ -34,7 +34,7 @@ I'm particularly interested in audio and graphics programming, as well as embedd
 
 Most of my projects are part of the 42 curriculum.
 
-- [minishell](REPOSITORY_URL) - A Unix shell implementation exploring process management, pipes, redirections and signal handling.
+- [minishell](https://github.com/JackUnrealPy/minihell) - A Unix shell implementation exploring process management, pipes, redirections and signal handling.
 - [miniRT](REPOSITORY_URL) - A simple ray tracer exploring graphics programming, ray tracing and geometric calculations.
 - [ft_irc](REPOSITORY_URL) - An IRC server implementation in C++, exploring TCP networking, socket programming and concurrency.
 - [Philosophers](REPOSITORY_URL) - An implementation of the Dining Philosophers problem, exploring multithreading and synchronization.
