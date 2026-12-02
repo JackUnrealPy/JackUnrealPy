@@ -35,9 +35,9 @@ I'm particularly interested in audio and graphics programming, as well as embedd
 Most of my projects are part of the 42 curriculum.
 
 - [minishell](https://github.com/JackUnrealPy/minihell) - A Unix shell implementation exploring process management, pipes, redirections and signal handling.
-- [miniRT](REPOSITORY_URL) - A simple ray tracer exploring graphics programming, ray tracing and geometric calculations.
-- [ft_irc](REPOSITORY_URL) - An IRC server implementation in C++, exploring TCP networking, socket programming and concurrency.
-- [Philosophers](REPOSITORY_URL) - An implementation of the Dining Philosophers problem, exploring multithreading and synchronization.
+- [miniRT](https://github.com/JackUnrealPy/miniRT) - A simple ray tracer exploring graphics programming, ray tracing and geometric calculations.
+- [ft_irc](https://github.com/JackUnrealPy/ft_irc) - An IRC server implementation in C++, exploring TCP networking, socket programming and concurrency.
+- [Philosophers](https://github.com/JackUnrealPy/Philosophers) - An implementation of the Dining Philosophers problem, exploring multithreading and synchronization.
 - [ft_transcendence](REPOSITORY_URL) - A full-stack chess platform, currently in development.
 - [42_bits](REPOSITORY_URL) - A collection of smaller projects covering C fundamentals, Unix programming and C++ exercises.
 
