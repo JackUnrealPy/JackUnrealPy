@@ -39,7 +39,7 @@ Most of my projects are part of the 42 curriculum.
 - [ft_irc](https://github.com/JackUnrealPy/ft_irc) - An IRC server implementation in C++, exploring TCP networking, socket programming and concurrency.
 - [Philosophers](https://github.com/JackUnrealPy/Philosophers) - An implementation of the Dining Philosophers problem, exploring multithreading and synchronization.
 - [ft_transcendence](REPOSITORY_URL) - A full-stack chess platform, currently in development.
-- [42_bits](REPOSITORY_URL) - A collection of smaller projects covering C fundamentals, Unix programming and C++ exercises.
+- [42_bits](https://github.com/JackUnrealPy/42_bits) - A collection of smaller projects covering C fundamentals, Unix programming and C++ exercises.
 
 ## Background
 
